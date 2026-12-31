@@ -136,9 +136,9 @@ The TypeScript types in `schemas/typescript/types.ts` are the source of truth. T
 
 ## How to view the OpenAPI without running anything locally
 
-Use any of the following online viewers. After this repo is public, you can point them directly to the raw `openapi.yaml` URL; until then, copy-paste the YAML content into the viewer.
+View the [OpenAPI specification](specs/openapi.yaml) on GitHub or open the [raw YAML on the main branch](https://raw.githubusercontent.com/openintentsframework/oif-specs/main/specs/openapi.yaml).
 
-- Swagger Editor: open `https://editor.swagger.io/` and paste the contents of `specs/openapi.yaml`.
+To explore the endpoints in Swagger Editor, open `https://editor.swagger.io/` and paste the raw YAML into the editor.
 
 No local server is required.
 
